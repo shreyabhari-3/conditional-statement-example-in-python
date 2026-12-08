@@ -7,9 +7,11 @@ print(type(name))
 print(type(age))
 a=2
 b=3
-sum = a+b
+c=8
+sum = a+b+c
 print (sum)
 first = int(input("Enter first number:"))
 second = int(input("Enter second number:"))
-sum = first + second
+third = int(input("Enter third number:"))
+sum = first + second + third
 print("sum is", sum)
