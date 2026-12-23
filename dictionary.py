@@ -39,5 +39,8 @@ x=int(input("enter marks in maths:"))
 marks.update({"maths": x})
 x=int(input("enter marks in science:"))
 marks.update({"science":x})
+<<<<<<< HEAD
 
 print(marks)
+=======
+>>>>>>> c0db45f86c3bdfe4808836e6f7681524a7fd7d78
